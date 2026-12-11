@@ -1,0 +1,27 @@
+:root{--bg:#10100e;--card:#1b1b17;--line:#33332b;--txt:#f5f5f0;--mut:#b8b8aa;--acc:#fac542;--acc-txt:#1a1608}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.7}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px 70px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:12px}
+.logo{font-weight:900;font-size:22px;color:var(--txt)}.logo span{color:var(--acc)}
+nav a{margin-left:18px;color:var(--mut);font-size:15px}
+h1{font-size:clamp(32px,6vw,54px);line-height:1.25;margin:34px 0 12px}
+h2{font-size:26px;margin:44px 0 12px}h3{margin:0 0 6px;font-size:19px}
+.lede{color:var(--mut);font-size:18px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.card.featured{border:2px solid var(--acc)}
+.tag{display:inline-block;font-size:12px;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:1px 10px;margin-bottom:10px}
+.tag.soon{color:var(--mut);border-color:var(--line)}
+.meta{color:var(--mut);font-size:15px}.price{font-weight:800;margin-top:12px}
+.btn{display:inline-block;background:var(--acc);color:var(--acc-txt);font-weight:800;border-radius:999px;padding:10px 22px;margin-top:16px}
+.btn:hover{text-decoration:none;opacity:.9}
+img.shot{width:100%;border-radius:14px;border:1px solid var(--line);margin:14px 0 6px}
+.caption{color:var(--mut);font-size:13px;margin-bottom:20px}
+table{width:100%;border-collapse:collapse;margin:14px 0}td,th{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+.note{background:#22221b;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:22px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:20px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center}
+.big{font-size:36px;font-weight:900;color:var(--acc)}
+footer{border-top:1px solid var(--line);margin-top:60px;padding-top:22px;color:var(--mut);font-size:14px}
+ul{padding-left:20px}
