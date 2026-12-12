@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ai-taiwan-launch.pages.dev/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://ai-taiwan-launch.pages.dev/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ai-taiwan-launch.pages.dev/tools/smooth-ai/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://ai-taiwan-launch.pages.dev/tools/visocanvas/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ai-taiwan-launch.pages.dev/tools/dark-studio/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ai-taiwan-launch.pages.dev/tools/rake/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ai-taiwan-launch.pages.dev/tools/gme-ai/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ai-taiwan-launch.pages.dev/submit/</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>

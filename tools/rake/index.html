@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K4RXNVWJ');</script>
+<!-- End Google Tag Manager -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rake 中文介紹：AI 韌體工程師，支援晶片與價格整理</title>
+<meta name="description" content="Rake 是桌面 AI 韌體工程工具：讀電路圖與 datasheet、寫 driver、build、燒錄、除錯。整理支援 MCU、定價與免費試用。">
+<link rel="canonical" href="https://ai-taiwan-launch.pages.dev/tools/rake/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI 台灣首發">
+<meta property="og:title" content="Rake 中文介紹：AI 韌體工程師，支援晶片與價格整理">
+<meta property="og:description" content="Rake 是桌面 AI 韌體工程工具：讀電路圖與 datasheet、寫 driver、build、燒錄、除錯。整理支援 MCU、定價與免費試用。">
+<meta property="og:url" content="https://ai-taiwan-launch.pages.dev/tools/rake/">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Rake 免費版能用多久？", "acceptedAnswer": {"@type": "Answer", "text": "最長 14 天、免信用卡，完整產品但 agent 用量有試用額度，額度或天數先到即結束。"}}, {"@type": "Question", "name": "Rake 支援哪些晶片？", "acceptedAnswer": {"@type": "Answer", "text": "STM32、Nordic nRF、RP2040/RP2350、ESP32 系列等 51 個 MCU 家族；AVR、STM8 與多數 RISC-V 未涵蓋。"}}, {"@type": "Question", "name": "Rake 多少錢？", "acceptedAnswer": {"@type": "Answer", "text": "Pro US$100/工程師/月、Ultra US$500/月（未稅），Teams 客製報價。"}}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K4RXNVWJ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="wrap">
+<header>
+  <a class="logo" href="/">AI <span>台灣首發</span></a>
+  <nav><a href="/">本週工具</a><a href="/submit/">For makers</a></nav>
+</header>
+
+<span class="tag">開發者 · 韌體工程</span>
+<h1>Rake：從電路圖到<br>真的跑起來的板子</h1>
+<p class="lede">韌體 bring-up 最煩的是 datasheet 查半天、driver 寫完 build 過了板子還是不動。Rake 宣稱把整條鏈做完：理解你的 PCB、寫程式、燒錄、再把暫存器讀回來驗證。</p>
+
+<img class="shot" src="/assets/rake-hero.svg" alt="Rake 官網產品畫面">
+<p class="caption">官網產品圖（2026-12-12 查證）：STM32 專案與感測器接線分析。</p>
+
+<h2>它實際做什麼</h2>
+<ul>
+<li><b>理解硬體</b>：讀專案、PCB、datasheet 回答問題並附引用頁碼；可上傳電路圖、netlist、BOM、Gerber、KiCad 匯出等。</li>
+<li><b>改程式可審閱</b>：每處修改以 diff 呈現，套用、丟棄或要求改少一點都由你決定。</li>
+<li><b>Build、燒錄、除錯</b>：驅動探針燒錄，讀回暫存器與變數驗證板子真的活了，不停在 build 成功。</li>
+<li><b>支援範圍</b>：10 家廠商、51 個 MCU 家族，含 STM32 全系、Nordic nRF、RP2040/RP2350、ESP32 系列；Make/CMake/ESP-IDF、C/C++、FreeRTOS/Zephyr/ThreadX；18 種除錯探針。Mac/Windows/Linux。</li>
+<li><b>未涵蓋</b>：AVR、STM8、多數 RISC-V、PlatformIO 建置，官網明示不在範圍。</li>
+</ul>
+
+<h2>價格（2026-12-12 查證）</h2>
+<table>
+<tr><th>方案</th><th>價格</th><th>內容</th></tr>
+<tr><td>Free</td><td>$0，免綁卡</td><td>最長 14 天完整產品，agent 用量有試用額度，僅 core models</td></tr>
+<tr><td>Pro</td><td>US$100/工程師/月（未稅）</td><td>frontier models＋每月 agent 額度可加購，月繳隨時取消</td></tr>
+<tr><td>Ultra</td><td>US$500/工程師/月（未稅）</td><td>Pro 的 6 倍額度</td></tr>
+<tr><td>Teams</td><td>Custom 報價</td><td>DPA、安全頁、優先支援</td></tr>
+</table>
+
+<h2>適合誰 / 不適合誰</h2>
+<table>
+<tr><td><b>適合</b></td><td>台灣硬體團隊的韌體工程師，尤其 STM32/ESP32 bring-up、換晶片、接新感測器的重複工作。</td></tr>
+<tr><td><b>不適合</b></td><td>用 AVR/STM8/PlatformIO 的專案；US$100/月對個人開發者不便宜，先用 14 天免費額度驗證再說。</td></tr>
+</table>
+
+<h2>註冊與中文支援（2026-12-12 查證）</h2>
+<ul>
+<li><b>註冊</b>：下載免帳號，app 內以 GitHub、Google 或 email 登入建帳號。</li>
+<li><b>中文</b>：官網與文件全英文，未公開宣稱中文介面或中文對話支援，無法確認。</li>
+<li><b>資料</b>：官網稱 prompts、選取的原始碼與 datasheet 摘錄經其 gateway 送模型供應商，gateway 不保留。</li>
+</ul>
+
+<h2>實測狀態（老實說）</h2>
+<p>目前完成的是<b>官網查證</b>。<b>真人實測進行中</b>：需要一塊真實開發板驗證燒錄與除錯宣稱，這部分測完才寫結論，不好也會照寫。</p>
+
+
+<h2>常見問題</h2>
+<p><b>Rake 免費版能用多久？</b></p>
+<p>最長 14 天、免信用卡，完整產品但 agent 用量有試用額度，額度或天數先到即結束。</p>
+<p><b>Rake 支援哪些晶片？</b></p>
+<p>STM32、Nordic nRF、RP2040/RP2350、ESP32 系列等 51 個 MCU 家族；AVR、STM8 與多數 RISC-V 未涵蓋。</p>
+<p><b>Rake 多少錢？</b></p>
+<p>Pro US$100/工程師/月、Ultra US$500/月（未稅），Teams 客製報價。</p>
+
+<p><a class="btn" href="https://www.rakelabs.ai/?utm_source=ai-taiwan-launch&utm_medium=referral&utm_campaign=rake" rel="noopener">到 Rake 免費試用</a></p>
+
+<footer>AI 台灣首發 · 本頁為編輯介紹，尚未與廠商合作；資訊查證於 2026-12-12。</footer>
+</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||!a.href)return;
+if(a.hostname&&a.hostname!==location.hostname){window.dataLayer=window.dataLayer||[];
+window.dataLayer.push({event:'outbound_click',link_url:a.href,link_text:(a.textContent||'').trim().slice(0,80)});}});
+</script>
+
+</body>
+</html>
