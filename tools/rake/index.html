@@ -48,10 +48,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>台灣硬體團隊的 bring-up 現場通常長這樣：新板子回來，感測器接上 STM32，datasheet 開了十幾個分頁，SPI 時序對了又對，程式 build 過了，板子就是沒反應。你開始懷疑接線、懷疑暫存器設定、懷疑自己，一個下午就耗在查「到底哪裡錯」。</p>
 <p>Rake 想把這段苦工接過去：它讀你的電路圖、netlist 和 datasheet，先告訴你這顆感測器接在哪組 SPI、要設定哪些暫存器並附上引用頁碼；改程式以 diff 呈現讓你審閱，套用後直接 build、經探針燒錄，再把暫存器讀回來驗證板子真的有回應。從查文件到「板子活了」，在同一個桌面 app 裡完成。</p>
 <p>支援 STM32、ESP32、Nordic 等 51 個 MCU 家族，對台灣常見的硬體專案覆蓋率不錯。Pro US$100/月不便宜，先用 14 天免費額度拿自己的板子驗證，真的省下 bring-up 時間再付費。</p>
-<table>
-<tr><td><b>適合</b></td><td>台灣硬體團隊的韌體工程師，尤其 STM32/ESP32 bring-up、換晶片、接新感測器的重複工作。</td></tr>
-<tr><td><b>不適合</b></td><td>用 AVR/STM8/PlatformIO 的專案；US$100/月對個人開發者不便宜，先用 14 天免費額度驗證再說。</td></tr>
-</table>
+<div class="fitgrid">
+<div class="fitbox fit-yes"><h3>適合</h3><ul>
+<li>台灣硬體團隊的韌體工程師，常做 bring-up 和接新感測器</li>
+<li>用 STM32、ESP32、nRF 等主流 MCU 的專案</li>
+<li>想把查 datasheet、寫 driver、燒錄除錯串成一條流程</li>
+</ul></div>
+<div class="fitbox fit-no"><h3>不適合</h3><ul>
+<li>用 AVR、STM8 或 PlatformIO 的專案，不在支援範圍</li>
+<li>個人開發者預算有限：Pro US$100/月，先用 14 天免費驗證</li>
+<li>需要中文介面或中文客服的人，官網未公開宣稱支援</li>
+</ul></div>
+</div>
 
 <h2>它實際做什麼</h2>
 <ul>

@@ -92,3 +92,11 @@ footer{border-top:1px solid var(--line);margin-top:var(--space-5);padding-top:22
   .btn,.card{transition:none}
   .btn:hover,.card:hover{transform:none}
 }
+
+.fitgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0}
+.fitbox{border-radius:14px;padding:18px 20px;background:var(--surface,#1c1c16);border:1px solid var(--border,#333)}
+.fitbox h3{margin:0 0 10px;font-size:1rem}
+.fit-yes h3{color:var(--accent,#e8c15a)}
+.fitbox ul{margin:0;padding-left:1.2em}
+.fitbox li{margin:6px 0;line-height:1.6}
+@media(max-width:640px){.fitgrid{grid-template-columns:1fr}}
