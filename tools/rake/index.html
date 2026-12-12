@@ -44,6 +44,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <img class="shot" src="/assets/rake-hero.svg" alt="Rake 官網產品畫面">
 <p class="caption">官網產品圖（2026-12-12 查證）：STM32 專案與感測器接線分析。</p>
 
+<h2>適合誰 / 不適合誰</h2>
+<p>台灣硬體團隊的 bring-up 現場通常長這樣：新板子回來，感測器接上 STM32，datasheet 開了十幾個分頁，SPI 時序對了又對，程式 build 過了，板子就是沒反應。你開始懷疑接線、懷疑暫存器設定、懷疑自己，一個下午就耗在查「到底哪裡錯」。</p>
+<p>Rake 想把這段苦工接過去：它讀你的電路圖、netlist 和 datasheet，先告訴你這顆感測器接在哪組 SPI、要設定哪些暫存器並附上引用頁碼；改程式以 diff 呈現讓你審閱，套用後直接 build、經探針燒錄，再把暫存器讀回來驗證板子真的有回應。從查文件到「板子活了」，在同一個桌面 app 裡完成。</p>
+<p>支援 STM32、ESP32、Nordic 等 51 個 MCU 家族，對台灣常見的硬體專案覆蓋率不錯。Pro US$100/月不便宜，先用 14 天免費額度拿自己的板子驗證，真的省下 bring-up 時間再付費。</p>
+<table>
+<tr><td><b>適合</b></td><td>台灣硬體團隊的韌體工程師，尤其 STM32/ESP32 bring-up、換晶片、接新感測器的重複工作。</td></tr>
+<tr><td><b>不適合</b></td><td>用 AVR/STM8/PlatformIO 的專案；US$100/月對個人開發者不便宜，先用 14 天免費額度驗證再說。</td></tr>
+</table>
+
 <h2>它實際做什麼</h2>
 <ul>
 <li><b>理解硬體</b>：讀專案、PCB、datasheet 回答問題並附引用頁碼；可上傳電路圖、netlist、BOM、Gerber、KiCad 匯出等。</li>
@@ -52,6 +61,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <li><b>支援範圍</b>：10 家廠商、51 個 MCU 家族，含 STM32 全系、Nordic nRF、RP2040/RP2350、ESP32 系列；Make/CMake/ESP-IDF、C/C++、FreeRTOS/Zephyr/ThreadX；18 種除錯探針。Mac/Windows/Linux。</li>
 <li><b>未涵蓋</b>：AVR、STM8、多數 RISC-V、PlatformIO 建置，官網明示不在範圍。</li>
 </ul>
+
+<h2>實測狀態（老實說）</h2>
+<p>目前完成的是<b>官網查證</b>。<b>真人實測進行中</b>：需要一塊真實開發板驗證燒錄與除錯宣稱，這部分測完才寫結論，不好也會照寫。</p>
 
 <h2>價格（2026-12-12 查證）</h2>
 <table>
@@ -62,22 +74,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <tr><td>Teams</td><td>Custom 報價</td><td>DPA、安全頁、優先支援</td></tr>
 </table>
 
-<h2>適合誰 / 不適合誰</h2>
-<table>
-<tr><td><b>適合</b></td><td>台灣硬體團隊的韌體工程師，尤其 STM32/ESP32 bring-up、換晶片、接新感測器的重複工作。</td></tr>
-<tr><td><b>不適合</b></td><td>用 AVR/STM8/PlatformIO 的專案；US$100/月對個人開發者不便宜，先用 14 天免費額度驗證再說。</td></tr>
-</table>
-
 <h2>註冊與中文支援（2026-12-12 查證）</h2>
 <ul>
 <li><b>註冊</b>：下載免帳號，app 內以 GitHub、Google 或 email 登入建帳號。</li>
 <li><b>中文</b>：官網與文件全英文，未公開宣稱中文介面或中文對話支援，無法確認。</li>
 <li><b>資料</b>：官網稱 prompts、選取的原始碼與 datasheet 摘錄經其 gateway 送模型供應商，gateway 不保留。</li>
 </ul>
-
-<h2>實測狀態（老實說）</h2>
-<p>目前完成的是<b>官網查證</b>。<b>真人實測進行中</b>：需要一塊真實開發板驗證燒錄與除錯宣稱，這部分測完才寫結論，不好也會照寫。</p>
-
 
 <h2>常見問題</h2>
 <p><b>Rake 免費版能用多久？</b></p>
@@ -88,6 +90,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>Pro US$100/工程師/月、Ultra US$500/月（未稅），Teams 客製報價。</p>
 
 <p><a class="btn" href="https://www.rakelabs.ai/?utm_source=ai-taiwan-launch&utm_medium=referral&utm_campaign=rake" rel="noopener">到 Rake 免費試用</a></p>
+
 
 <footer>AI 台灣首發 · 本頁為編輯介紹，尚未與廠商合作；資訊查證於 2026-12-12。</footer>
 </div>
