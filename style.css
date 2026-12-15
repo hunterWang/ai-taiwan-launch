@@ -142,3 +142,16 @@ h2,h3{text-wrap:balance}
 a,.btn{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .price,td,.summary dd{font-variant-numeric:tabular-nums}
 @media (max-width:640px){html{scroll-padding-bottom:104px}}
+
+/* homepage tool cards: logo-led */
+a.card{text-decoration:none;color:var(--txt)}
+.card-logo{display:flex;align-items:center;justify-content:center;width:88px;height:88px;
+  background:#f5f5f0;border-radius:20px;margin-bottom:16px;overflow:hidden}
+.card-logo img{width:72px;height:72px;object-fit:contain}
+.card h3{font-size:20px;margin:0 0 4px}
+.tagline{color:var(--mut);font-size:15px;line-height:1.6;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.chip{font-size:13px;font-weight:700;color:var(--mut);border:1px solid var(--line);
+  border-radius:999px;padding:3px 12px}
+.new-label{display:inline-block;align-self:flex-start;font-size:12px;font-weight:800;color:var(--mut);
+  border:1px solid var(--line);border-radius:999px;padding:4px 12px;margin-bottom:8px}
