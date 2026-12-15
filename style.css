@@ -240,3 +240,12 @@ footer{margin-top:64px;padding-top:20px;border-top:.5px solid var(--separator);c
 #tool-grid .tagline{grid-column:2;margin:0 0 12px}
 #tool-grid .chips{grid-column:1/3}
 #tool-grid .new-label{grid-column:1/3;justify-self:start}
+
+/* 本週推廣大卡同樣橫式:logo 左,右上名稱,右下說明 */
+.grid:not(#tool-grid) .card:not(.promo-slot):not(.mini){display:grid;grid-template-columns:72px 1fr;column-gap:18px;align-content:start}
+.grid:not(#tool-grid) .card:not(.promo-slot):not(.mini) .card-logo{grid-row:1/4;width:72px;height:72px;border-radius:16px;margin:0}
+.grid:not(#tool-grid) .card:not(.promo-slot):not(.mini) .card-logo img{width:58px;height:58px}
+.grid:not(#tool-grid) .card:not(.promo-slot):not(.mini) .featured-label{grid-column:2;justify-self:start;margin-bottom:8px}
+.grid:not(#tool-grid) .card:not(.promo-slot):not(.mini) h3{grid-column:2}
+.grid:not(#tool-grid) .card:not(.promo-slot):not(.mini) .tagline{grid-column:2}
+.grid:not(#tool-grid) .card:not(.promo-slot):not(.mini) .chips{grid-column:1/3;margin-top:16px}
