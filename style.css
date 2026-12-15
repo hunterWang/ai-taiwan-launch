@@ -290,3 +290,14 @@ footer{margin-top:64px;padding-top:20px;border-top:.5px solid var(--separator);c
 .promo-grid .promo-slot .tagline{font-size:.875rem;margin-bottom:10px}
 .promo-grid .promo-slot .btn{margin-top:4px}
 @media(max-width:820px){.promo-grid{grid-template-columns:1fr}}
+
+/* flow steps */
+.flow{display:flex;align-items:stretch;gap:12px;margin:16px 0 24px}
+.flow-step{flex:1;background:var(--bg-cell);border-radius:var(--radius-md);padding:20px;
+  display:flex;flex-direction:column;gap:6px}
+.flow-step b{font-size:1.25rem}
+.flow-step span:last-child{color:var(--label-2);line-height:1.47}
+.flow-num{width:36px;height:36px;border-radius:50%;background:var(--accent-fill);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:6px}
+.flow-arrow{align-self:center;color:var(--label-3);font-size:1.5rem}
+@media(max-width:700px){.flow{flex-direction:column}.flow-arrow{transform:rotate(90deg)}}
