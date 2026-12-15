@@ -56,50 +56,67 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <h2 id="tools">全部工具</h2>
-<div class="grid">
-  <a class="card featured" href="/tools/smooth-ai/">
+<div class="toolbar">
+  <input id="tool-search" type="search" placeholder="搜尋工具或用途，例如：簡報、剪影片、demo" aria-label="搜尋工具">
+  <div class="filters" role="group" aria-label="分類篩選">
+    <button class="fchip on" data-f="all">全部</button>
+    <button class="fchip" data-f="會議">會議</button>
+    <button class="fchip" data-f="簡報">簡報</button>
+    <button class="fchip" data-f="設計">設計</button>
+    <button class="fchip" data-f="影片">影片</button>
+    <button class="fchip" data-f="行銷">行銷</button>
+    <button class="fchip" data-f="遊戲">遊戲</button>
+    <button class="fchip" data-f="開發">開發</button>
+    <button class="fchip" data-f="日常">日常</button>
+    <button class="fchip" data-f="zh">有中文支援</button>
+    <button class="fchip" data-f="free">有免費方案</button>
+  </div>
+  <p class="meta" id="tool-count"></p>
+</div>
+<div class="grid" id="tool-grid">
+  <a class="card featured" href="/tools/smooth-ai/" data-cat="會議" data-kw="英文會議 翻譯 即時翻譯 回覆 上班族 meeting" data-flags="zh free">
     <span class="featured-label">編輯精選</span><span class="card-logo"><img src="/assets/logos/smooth-ai.svg" alt="Smooth AI logo" width="72" height="72" loading="lazy"></span>
     <h3>Smooth AI</h3>
     <p class="tagline">英文會議即時翻譯＋回覆建議</p>
     <span class="chips"><span class="chip">免費 200 分鐘</span><span class="chip">繁中版</span></span>
   </a>
-  <a class="card" href="/tools/visocanvas/">
+  <a class="card" href="/tools/visocanvas/" data-cat="設計" data-kw="商品圖 去背 廣告 設計畫布 電商 賣家" data-flags="zh free">
     <span class="card-logo"><img src="/assets/logos/visocanvas.svg" alt="VisoCanvas logo" width="72" height="72" loading="lazy"></span>
     <h3>VisoCanvas</h3>
     <p class="tagline">節點式畫布做商品圖、去背、廣告視頻</p>
     <span class="chips"><span class="chip">免費點數</span><span class="chip">簡中介面</span></span>
   </a>
-  <a class="card" href="/tools/dark-studio/">
+  <a class="card" href="/tools/dark-studio/" data-cat="影片" data-kw="剪影片 剪輯 影片 agent mac 創作者" data-flags="free">
     <span class="card-logo"><img src="/assets/logos/dark-studio.svg" alt="Dark Studio logo" width="72" height="72" loading="lazy"></span>
     <h3>Dark Studio</h3>
     <p class="tagline">用自己的 AI agent 剪影片的 Mac app</p>
     <span class="chips"><span class="chip">首專案免費</span><span class="chip">中文未確認</span></span>
   </a>
-  <a class="card" href="/tools/rake/">
+  <a class="card" href="/tools/rake/" data-cat="開發" data-kw="韌體 driver 電路圖 開發者 硬體" data-flags="free">
     <span class="card-logo"><img src="/assets/logos/rake.svg" alt="Rake logo" width="72" height="72" loading="lazy"></span>
     <h3>Rake</h3>
     <p class="tagline">AI 韌體工程師：電路圖到能跑的板子</p>
     <span class="chips"><span class="chip">14 天免費</span><span class="chip">全英文</span></span>
   </a>
-  <a class="card" href="/tools/gme-ai/">
+  <a class="card" href="/tools/gme-ai/" data-cat="日常" data-kw="對話 生圖 會議 知識庫 日本 平台 上班族" data-flags="zh free">
     <span class="card-logo"><img src="/assets/logos/gme-ai.svg" alt="GME AI logo" width="72" height="72" loading="lazy"></span>
     <h3>GME AI</h3>
     <p class="tagline">日本綜合 AI 平台：對話、生圖、會議</p>
     <span class="chips"><span class="chip">3 個月免費</span><span class="chip">對話支援中文</span></span>
   </a>
-  <a class="card" href="/tools/arcdemo/">
+  <a class="card" href="/tools/arcdemo/" data-cat="行銷" data-kw="demo 互動 產品展示 b2b 賣家 行銷" data-flags="free">
     <span class="new-label">本週新增</span><span class="card-logo"><img src="/assets/logos/arcdemo.svg" alt="ArcDemo logo" width="72" height="72" loading="lazy"></span>
     <h3>ArcDemo</h3>
     <p class="tagline">把產品流程錄成可點的互動 demo</p>
     <span class="chips"><span class="chip">Free 方案</span><span class="chip">英文介面</span></span>
   </a>
-  <a class="card" href="/tools/syaxis/">
+  <a class="card" href="/tools/syaxis/" data-cat="簡報" data-kw="簡報 ppt powerpoint 上班族" data-flags="free">
     <span class="new-label">本週新增</span><span class="card-logo"><img src="/assets/logos/syaxis.svg" alt="Syaxis logo" width="72" height="72" loading="lazy"></span>
     <h3>Syaxis</h3>
     <p class="tagline">給主題就產出可匯出的 AI 簡報</p>
     <span class="chips"><span class="chip">Free 75 credits</span><span class="chip">英文介面</span></span>
   </a>
-  <a class="card" href="/tools/spriteai/">
+  <a class="card" href="/tools/spriteai/" data-cat="遊戲" data-kw="遊戲素材 2d 角色動畫 tileset unity godot 開發者" data-flags="free">
     <span class="new-label">本週新增</span><span class="card-logo"><img src="/assets/logos/spriteai.svg" alt="SpriteAI.io logo" width="72" height="72" loading="lazy"></span>
     <h3>SpriteAI.io</h3>
     <p class="tagline">同風格生成 2D 遊戲素材與動畫</p>
@@ -142,6 +159,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||!a.href)return;
 if(a.hostname&&a.hostname!==location.hostname){window.dataLayer=window.dataLayer||[];
 window.dataLayer.push({event:'outbound_click',link_url:a.href,link_text:(a.textContent||'').trim().slice(0,80)});}});
+</script>
+<script>
+(function(){var q=document.getElementById('tool-search'),grid=document.getElementById('tool-grid'),
+cards=[].slice.call(grid.querySelectorAll('.card')),count=document.getElementById('tool-count'),active='all';
+function apply(){var s=q.value.trim().toLowerCase(),n=0;
+cards.forEach(function(c){var hay=(c.textContent+' '+(c.dataset.kw||'')).toLowerCase();
+var ok=(!s||hay.indexOf(s)>-1)&&(active==='all'||c.dataset.cat===active||(c.dataset.flags||'').split(' ').indexOf(active)>-1);
+c.style.display=ok?'':'none';if(ok)n++;});
+count.textContent=n+' 個工具';}
+q.addEventListener('input',apply);
+document.querySelectorAll('.fchip').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.fchip').forEach(function(x){x.classList.remove('on')});
+b.classList.add('on');active=b.dataset.f;apply();});});
+apply();})();
 </script>
 </body>
 </html>
