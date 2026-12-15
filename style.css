@@ -301,3 +301,6 @@ footer{margin-top:64px;padding-top:20px;border-top:.5px solid var(--separator);c
   display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:6px}
 .flow-arrow{align-self:center;color:var(--label-3);font-size:1.5rem}
 @media(max-width:700px){.flow{flex-direction:column}.flow-arrow{transform:rotate(90deg)}}
+.flow-icon{width:44px;height:44px;border-radius:12px;background:var(--fill-2);color:var(--accent-text);
+  display:flex;align-items:center;justify-content:center;margin-bottom:6px}
+.flow-icon svg{width:24px;height:24px}
