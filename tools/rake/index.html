@@ -11,6 +11,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10100e">
 <title>Rake 中文介紹：AI 韌體工程師價格、支援晶片與中文支援</title>
 <meta name="description" content="Rake 是桌面 AI 韌體工程工具：讀電路圖與 datasheet、寫 driver、build、燒錄、除錯。整理支援 MCU、價格、免費試用與中文支援狀態（官網全英文）。">
 <link rel="canonical" href="https://ai-taiwan-launch.pages.dev/tools/rake/">
@@ -20,8 +21,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:title" content="Rake 中文介紹：AI 韌體工程師價格、支援晶片與中文支援">
 <meta property="og:description" content="Rake 是桌面 AI 韌體工程工具：讀電路圖與 datasheet、寫 driver、build、燒錄、除錯。整理支援 MCU、價格、免費試用與中文支援狀態（官網全英文）。">
 <meta property="og:url" content="https://ai-taiwan-launch.pages.dev/tools/rake/">
+<meta property="og:image" content="https://ai-taiwan-launch.pages.dev/assets/rake-hero.svg">
 <meta property="og:locale" content="zh_TW">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ai-taiwan-launch.pages.dev/assets/rake-hero.svg">
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Rake 免費版能用多久？","acceptedAnswer":{"@type":"Answer","text":"最長 14 天、免信用卡，完整產品但 agent 用量有試用額度，額度或天數先到即結束。"}},{"@type":"Question","name":"Rake 支援哪些晶片？","acceptedAnswer":{"@type":"Answer","text":"STM32、Nordic nRF、RP2040/RP2350、ESP32 系列等 51 個 MCU 家族；AVR、STM8 與多數 RISC-V 未涵蓋。"}},{"@type":"Question","name":"Rake 多少錢？","acceptedAnswer":{"@type":"Answer","text":"Pro US$100/工程師/月、Ultra US$500/月（未稅），Teams 客製報價。"}},{"@type":"Question","name":"Rake 支不支援中文？","acceptedAnswer":{"@type":"Answer","text":"官網與文件全英文，未公開宣稱中文介面或中文對話支援，無法確認（2026-12-12 查證）。"}},{"@type":"Question","name":"Rake 有替代方案嗎？","acceptedAnswer":{"@type":"Answer","text":"本頁尚未做競品實測比較。用 AVR、STM8、多數 RISC-V 或 PlatformIO 的專案不在 Rake 支援範圍；支援晶片內可先用 14 天免費試用驗證，Pro 為 US$100/工程師/月。"}}]}</script>
 </head>
@@ -31,6 +34,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
+<a class="skip" href="#main">跳到主要內容</a>
 <div class="wrap">
 <header>
   <a class="logo" href="/">AI <span>台灣首發</span></a>
@@ -38,10 +42,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </header>
 
 <span class="tag">開發者 · 韌體工程</span>
-<h1>Rake：從電路圖到<br>真的跑起來的板子</h1>
+<h1 id="main" tabindex="-1">Rake：從電路圖到<br>真的跑起來的板子</h1>
 <p class="lede">韌體 bring-up 最煩的是 datasheet 查半天、driver 寫完 build 過了板子還是不動。Rake 宣稱把整條鏈做完：理解你的 PCB、寫程式、燒錄、再把暫存器讀回來驗證。</p>
+<dl class="summary"><div><dt>價格</dt><dd>14 天免費 · Pro US$100/月起（約 NT$3,100）</dd></div><div><dt>中文支援</dt><dd>官網全英文，未宣稱中文支援</dd></div><div><dt>適合誰</dt><dd>做 bring-up 的韌體工程師</dd></div></dl>
+<p class="meta disclosure">編輯介紹 · 未與廠商合作 · 官網查證 2026-12-12 · 真人實測進行中。價格以官網為準。</p>
+<p class="cta-row"><a class="btn" href="https://www.rakelabs.ai/?utm_source=ai-taiwan-launch&utm_medium=referral&utm_campaign=rake" rel="noopener">到 Rake 免費試用</a></p>
 
-<img class="shot" src="/assets/rake-hero.svg" alt="Rake 官網產品畫面">
+<img class="shot" src="/assets/rake-hero.svg" alt="Rake 官網產品畫面" width="1200" height="675" fetchpriority="high">
 <p class="caption">官網產品圖（2026-12-12 查證）：STM32 專案與感測器接線分析。</p>
 
 <h2>適合誰 / 不適合誰</h2>
@@ -74,13 +81,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>目前完成的是<b>官網查證</b>。<b>真人實測進行中</b>：需要一塊真實開發板驗證燒錄與除錯宣稱，這部分測完才寫結論，不好也會照寫。</p>
 
 <h2>價格（2026-12-12 查證）</h2>
-<table>
+<div class="table-wrap"><table>
 <tr><th>方案</th><th>價格</th><th>內容</th></tr>
 <tr><td>Free</td><td>$0，免綁卡</td><td>最長 14 天完整產品，agent 用量有試用額度，僅 core models</td></tr>
 <tr><td>Pro</td><td>US$100/工程師/月（未稅）</td><td>frontier models＋每月 agent 額度可加購，月繳隨時取消</td></tr>
 <tr><td>Ultra</td><td>US$500/工程師/月（未稅）</td><td>Pro 的 6 倍額度</td></tr>
 <tr><td>Teams</td><td>Custom 報價</td><td>DPA、安全頁、優先支援</td></tr>
-</table>
+</table></div>
+<p class="cta-row"><a class="btn" href="https://www.rakelabs.ai/?utm_source=ai-taiwan-launch&utm_medium=referral&utm_campaign=rake" rel="noopener">到 Rake 免費試用</a></p>
 
 <h2>註冊與中文支援（2026-12-12 查證）</h2>
 <ul>
@@ -110,6 +118,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <footer>AI 台灣首發 · 本頁為編輯介紹，尚未與廠商合作；資訊查證於 2026-12-12。</footer>
 </div>
+<div class="sticky-cta"><a class="btn" href="https://www.rakelabs.ai/?utm_source=ai-taiwan-launch&utm_medium=referral&utm_campaign=rake" rel="noopener">到 Rake 免費試用</a></div>
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||!a.href)return;
 if(a.hostname&&a.hostname!==location.hostname){window.dataLayer=window.dataLayer||[];
