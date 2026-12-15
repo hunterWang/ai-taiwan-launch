@@ -188,3 +188,31 @@ a.card{text-decoration:none;color:var(--txt)}
 .story-steps{list-style:none;margin:28px 0;padding:0;display:grid;gap:14px;max-width:46em}
 .story-steps li{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;line-height:1.7}
 .step-time{flex:0 0 auto;font-weight:800;color:var(--acc);white-space:nowrap}
+
+/* sticky header + next steps (2026-12-15 UX) */
+header{position:sticky;top:0;background:rgba(16,16,14,.92);backdrop-filter:blur(8px);z-index:10}
+.breadcrumb{margin:0 0 10px}
+.breadcrumb a{color:var(--mut)}
+.next-steps{margin-top:var(--space-5);border-top:1px solid var(--line);padding-top:8px}
+.card.mini{padding:18px}
+.card-logo.sm{width:56px;height:56px}
+.card-logo.sm img{width:44px;height:44px}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.story-next{background:var(--surface-2);border-left:4px solid var(--acc);border-radius:8px;padding:14px 18px;max-width:46em}
+.chip,.price{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+/* promoted band signature */
+#promoted{border-left-color:var(--acc)}
+/* maker page color blocks */
+.maker-hero{background:linear-gradient(135deg,#fac542,#f59e0b);color:#1a1608;border-radius:20px;padding:36px 32px;margin-bottom:var(--space-4)}
+.maker-hero h1{color:#1a1608;margin-top:6px}
+.eyebrow{font-family:ui-monospace,Menlo,monospace;font-size:13px;font-weight:800;letter-spacing:.18em;margin:0}
+.mock{background:#10100e;color:var(--txt);border-radius:14px;padding:14px;margin-top:24px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.mock-bar{display:flex;align-items:center;gap:6px;margin-bottom:12px}
+.mock-bar span{width:10px;height:10px;border-radius:50%;background:#55554a}
+.mock-bar em{font-style:normal;color:var(--mut);font-size:13px;margin-left:8px;font-family:ui-monospace,Menlo,monospace}
+.mock-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:8px}
+.mock-row.hot{border-color:var(--acc)}
+.mock-row span{color:var(--mut)}
+.badge-refund{display:inline-block;background:var(--acc);color:var(--acc-txt);font-weight:800;border-radius:999px;padding:6px 16px;font-size:14px}
+.stat{background:var(--surface-2)}
+.stat .big{color:var(--acc)}
