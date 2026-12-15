@@ -275,3 +275,18 @@ footer{margin-top:64px;padding-top:20px;border-top:.5px solid var(--separator);c
 .promo-grid .promo-slot .tagline{flex:1 1 280px;margin:0}
 .promo-grid .promo-slot p{margin:0}
 @media(max-width:700px){.promo-grid{grid-template-columns:1fr}}
+
+/* 本週推廣縮小:對受眾是次要資訊,不佔版面 */
+.promo-grid{grid-template-columns:repeat(3,1fr)}
+.promo-card{padding:16px}
+.promo-card .card-logo{width:52px;height:52px;border-radius:12px}
+.promo-card .card-logo img{width:40px;height:40px;border-radius:9px}
+.promo-card h3{font-size:1.0625rem}
+.promo-card .tagline{font-size:.875rem}
+.promo-card .featured-label{font-size:.75rem;padding:4px 12px}
+.promo-cta{min-height:0;margin-top:12px;background:none;color:var(--accent-text);padding:0;font-size:.9375rem}
+.promo-grid .promo-slot{grid-column:auto;display:block;padding:16px}
+.promo-grid .promo-slot h3{font-size:1.0625rem;margin-bottom:6px}
+.promo-grid .promo-slot .tagline{font-size:.875rem;margin-bottom:10px}
+.promo-grid .promo-slot .btn{margin-top:4px}
+@media(max-width:820px){.promo-grid{grid-template-columns:1fr}}
