@@ -180,3 +180,11 @@ a.card{text-decoration:none;color:var(--txt)}
 
 .card.promo-slot{border-style:dashed}
 .card.promo-slot .meta{word-break:break-all}
+
+.steps{margin:0 0 14px;padding-left:1.2em;line-height:1.7;color:var(--mut)}
+.steps a{font-weight:700}
+.scenario h3 a{color:var(--txt);text-decoration:none}
+.scenario h3 a:hover{text-decoration:underline}
+.story-steps{list-style:none;margin:28px 0;padding:0;display:grid;gap:14px;max-width:46em}
+.story-steps li{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;line-height:1.7}
+.step-time{flex:0 0 auto;font-weight:800;color:var(--acc);white-space:nowrap}
