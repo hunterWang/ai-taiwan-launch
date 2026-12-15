@@ -37,9 +37,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </header>
 <h1 id="main" tabindex="-1">實戰範例</h1>
 <p class="lede">每篇都是一個真實任務的完整做法：主角、期限、一步步用哪些工具完成。選一篇跟你最像的，照著做。目前 6 篇，持續增加。</p>
-<div class="filters" role="group" aria-label="依身份篩選">
-<button class="fchip on" data-filter="all">全部</button><button class="fchip" data-filter="maker">indie maker</button><button class="fchip" data-filter="seller">電商賣家</button><button class="fchip" data-filter="office">上班族</button><button class="fchip" data-filter="creator">影音創作者</button><button class="fchip" data-filter="dev">接案開發者</button><button class="fchip" data-filter="life">生活</button>
-</div>
 <div class="post-list">
 <a class="post-row" data-cat="maker" href="/scenarios/maker-launch-weekend/">
     <span class="post-avatar" aria-hidden="true">I</span>
@@ -107,12 +104,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 document.addEventListener('click',function(e){var a=e.target.closest('a');if(!a||!a.href)return;
 if(a.hostname&&a.hostname!==location.hostname){window.dataLayer=window.dataLayer||[];
 window.dataLayer.push({event:'outbound_click',link_url:a.href,link_text:(a.textContent||'').trim().slice(0,80)});}});
-</script>
-<script>
-document.querySelectorAll('.fchip').forEach(function(b){b.addEventListener('click',function(){
-document.querySelectorAll('.fchip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
-var f=b.dataset.filter;document.querySelectorAll('.post-row').forEach(function(r){
-r.style.display=(f==='all'||r.dataset.cat===f)?'':'none'});});});
 </script>
 </body>
 </html>
