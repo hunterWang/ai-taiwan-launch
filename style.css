@@ -219,3 +219,7 @@ header{position:sticky;top:0;background:rgba(16,16,14,.92);backdrop-filter:blur(
 
 /* anchor offset for sticky header */
 h2[id]{scroll-margin-top:110px}
+
+.story-tools{margin:4px 0 14px}
+.story-tools .chip a{color:var(--mut);text-decoration:none}
+.story-tools .chip a:hover{color:var(--txt)}
