@@ -12,7 +12,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-K4RXNVWJ');</script>
 <!-- End Google Tag Manager -->'''
-CSS='/style.css?v=202612160941'
+CSS='/style.css?v=202612162211'
 def head(title,desc,url,zh_url):
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -42,7 +42,7 @@ def head(title,desc,url,zh_url):
 <div class="wrap">
 <header>
   <a class="logo" href="/en/">AI <span>Taiwan Launch</span></a>
-  <nav><a href="/en/">Home</a><a href="/scenarios/">Worked examples</a><a href="/submit/">For makers</a><a href="{zh_url.replace('https://ai-taiwan-launch.pages.dev','')}">中文</a></nav>
+  <nav><a href="/en/">Home</a><a href="/scenarios/">Worked examples</a><a href="/submit/">For makers</a></nav><span class="lang-switch"><a href="{zh_url.replace('https://ai-taiwan-launch.pages.dev','')}">中文</a><span class="on">EN</span></span>
 </header>
 '''
 FOOT='''<footer>AI Taiwan Launch · New AI tools, introduced to Taiwan users in Traditional Chinese. <a href="/submit/">Launch your tool in Taiwan — US$29</a></footer>

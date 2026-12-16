@@ -305,3 +305,9 @@ footer{margin-top:64px;padding-top:20px;border-top:.5px solid var(--separator);c
   display:flex;align-items:center;justify-content:center;margin-bottom:6px}
 .flow-icon svg{width:24px;height:24px}
 #tool-grid .card.featured{outline:none}
+
+/* 語言切換與頁面導覽分開 */
+.lang-switch{display:inline-flex;gap:2px;padding:2px;border-radius:9px;background:var(--segment-track);margin-left:8px}
+.lang-switch a,.lang-switch span{padding:6px 12px;border-radius:7px;font-size:.875rem;font-weight:500;color:var(--label-2);min-height:32px;display:inline-flex;align-items:center}
+.lang-switch .on{background:var(--segment-selected);color:var(--label);box-shadow:0 1px 2px rgba(0,0,0,.12)}
+.lang-switch a:hover{text-decoration:none;color:var(--label)}
