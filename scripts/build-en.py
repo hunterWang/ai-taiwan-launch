@@ -42,7 +42,7 @@ def head(title,desc,url,zh_url):
 <div class="wrap">
 <header>
   <a class="logo" href="/en/">AI <span>Taiwan Launch</span></a>
-  <nav><a href="/en/">Home</a><a href="/scenarios/">實戰範例</a><a href="/submit/">For makers</a><a href="{zh_url.replace('https://ai-taiwan-launch.pages.dev','')}">中文</a></nav>
+  <nav><a href="/en/">Home</a><a href="/scenarios/">Worked examples</a><a href="/submit/">For makers</a><a href="{zh_url.replace('https://ai-taiwan-launch.pages.dev','')}">中文</a></nav>
 </header>
 '''
 FOOT='''<footer>AI Taiwan Launch · New AI tools, introduced to Taiwan users in Traditional Chinese. <a href="/submit/">Launch your tool in Taiwan — US$29</a></footer>
@@ -63,10 +63,16 @@ use_html=''.join(f'<a class="use" href="/en/tools/{s}/">{label}<span>{name}</spa
 home=head('AI Taiwan Launch — New AI tools, introduced to Taiwan',
  'A Traditional Chinese directory of newly launched indie AI tools, organized by use case. Makers: launch in Taiwan for US$29.',
  'https://ai-taiwan-launch.pages.dev/en/','https://ai-taiwan-launch.pages.dev/')
+promo=[t for t in tools if t['slug'] in ('smooth-ai','arcdemo')]
 home+=f'''<h1 id="main" tabindex="-1">New AI tools from around the world,<br>introduced to Taiwan.</h1>
 <p class="lede">We show Taiwan users what each tool can do for them — usage, pricing and Chinese support, in Traditional Chinese. <a href="/submit/">Makers: launch here for US$29 →</a></p>
 <h2>What do you want to do?</h2>
 <div class="uses">{use_html}</div>
+<h2>Promoted this week</h2>
+<div class="grid promo-grid">{''.join(card(t) for t in promo)}
+<div class="card promo-slot"><span class="featured-label">Spot open</span><h3>Your tool here</h3>
+<p class="tagline">US$29 permanent listing in Taiwan. This homepage spot: US$29/week add-on.</p>
+<p><a class="btn" href="/submit/">For makers</a></p></div></div>
 <h2>All tools</h2>
 <div class="grid" id="tool-grid">
 {''.join(card(t) for t in tools)}
