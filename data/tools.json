@@ -1,0 +1,488 @@
+[
+  {
+    "slug": "smooth-ai",
+    "name": "Smooth AI",
+    "category_zh": "會議",
+    "category_en": "Meetings",
+    "flags": [
+      "zh",
+      "free"
+    ],
+    "tagline_zh": "英文會議即時翻譯＋回覆建議",
+    "chips_zh": [
+      "免費 200 分鐘",
+      "繁中版"
+    ],
+    "tagline_en": "Live translation + reply suggestions for English meetings",
+    "chips_en": [
+      "200 free minutes",
+      "Traditional Chinese"
+    ],
+    "official": "https://www.trysmooth.ai/zh-TW"
+  },
+  {
+    "slug": "visocanvas",
+    "name": "VisoCanvas",
+    "category_zh": "設計",
+    "category_en": "Design",
+    "flags": [
+      "zh",
+      "free"
+    ],
+    "tagline_zh": "節點式畫布做商品圖、去背、廣告視頻",
+    "chips_zh": [
+      "免費點數",
+      "簡中介面"
+    ],
+    "tagline_en": "Node canvas for product shots, background removal and ad video",
+    "chips_en": [
+      "Free credits",
+      "Simplified Chinese UI"
+    ],
+    "official": "https://visocanvas.com/"
+  },
+  {
+    "slug": "dark-studio",
+    "name": "Dark Studio",
+    "category_zh": "影片",
+    "category_en": "Video",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "用自己的 AI agent 剪影片的 Mac app",
+    "chips_zh": [
+      "首專案免費",
+      "Mac 版"
+    ],
+    "tagline_en": "Mac app that edits video with your own AI agent",
+    "chips_en": [
+      "First project free",
+      "Mac"
+    ],
+    "official": "https://darkstud.io/"
+  },
+  {
+    "slug": "rake",
+    "name": "Rake",
+    "category_zh": "開發",
+    "category_en": "Dev",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "AI 韌體工程師：電路圖到能跑的板子",
+    "chips_zh": [
+      "14 天免費",
+      "全英文"
+    ],
+    "tagline_en": "AI firmware engineer: from schematic to a running board",
+    "chips_en": [
+      "14-day free trial",
+      "English"
+    ],
+    "official": "https://www.rakelabs.ai/"
+  },
+  {
+    "slug": "gme-ai",
+    "name": "GME AI",
+    "category_zh": "日常",
+    "category_en": "Daily life",
+    "flags": [
+      "zh",
+      "free"
+    ],
+    "tagline_zh": "日本綜合 AI 平台：對話、生圖、會議",
+    "chips_zh": [
+      "3 個月免費",
+      "對話支援中文"
+    ],
+    "tagline_en": "Japanese all-in-one AI: chat, images, meetings",
+    "chips_en": [
+      "3 months free",
+      "Chinese chat"
+    ],
+    "official": "https://gme.aimovejp.com/"
+  },
+  {
+    "slug": "arcdemo",
+    "name": "ArcDemo",
+    "category_zh": "行銷",
+    "category_en": "Marketing",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "把產品流程錄成可點的互動 demo",
+    "chips_zh": [
+      "Free 方案",
+      "英文介面"
+    ],
+    "tagline_en": "Record your product flow as a clickable interactive demo",
+    "chips_en": [
+      "Free plan",
+      "English UI"
+    ],
+    "official": "https://arcdemo.io/"
+  },
+  {
+    "slug": "syaxis",
+    "name": "Syaxis",
+    "category_zh": "簡報",
+    "category_en": "Slides",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "給主題就產出可匯出的 AI 簡報",
+    "chips_zh": [
+      "Free 75 credits",
+      "英文介面"
+    ],
+    "tagline_en": "AI presentations you can actually export",
+    "chips_en": [
+      "Free 75 credits",
+      "English UI"
+    ],
+    "official": "https://syaxis.ai/"
+  },
+  {
+    "slug": "spriteai",
+    "name": "SpriteAI.io",
+    "category_zh": "遊戲",
+    "category_en": "Games",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "同風格生成 2D 遊戲素材與動畫",
+    "chips_zh": [
+      "Free 方案",
+      "英文介面"
+    ],
+    "tagline_en": "Consistent 2D game assets and animation",
+    "chips_en": [
+      "Free plan",
+      "English UI"
+    ],
+    "official": "https://spriteai.io/"
+  },
+  {
+    "slug": "noter-ai",
+    "name": "Noter AI",
+    "category_zh": "會議",
+    "category_en": "Meetings",
+    "flags": [
+      "zh",
+      "free"
+    ],
+    "tagline_zh": "AI bot 進會議產逐字稿、摘要與待辦",
+    "chips_zh": [
+      "每天免費 3 則",
+      "可譯繁中"
+    ],
+    "tagline_en": "AI bot joins meetings for transcripts, summaries and to-dos",
+    "chips_en": [
+      "3 free / day",
+      "Translates to Chinese"
+    ],
+    "official": "https://www.noterai.net/"
+  },
+  {
+    "slug": "demoly",
+    "name": "Demoly",
+    "category_zh": "行銷",
+    "category_en": "Marketing",
+    "flags": [
+      "zh",
+      "free"
+    ],
+    "tagline_zh": "貼產品 URL，AI 操作介面錄 demo 影片",
+    "chips_zh": [
+      "送 300 credits",
+      "產出含中文"
+    ],
+    "tagline_en": "Paste a URL, get a narrated demo video",
+    "chips_en": [
+      "300 free credits",
+      "Output incl. Chinese"
+    ],
+    "official": "https://demoly.ai/"
+  },
+  {
+    "slug": "pan-ai",
+    "name": "Pan AI",
+    "category_zh": "日常",
+    "category_en": "Daily life",
+    "flags": [
+      "zh",
+      "free"
+    ],
+    "tagline_zh": "手機看著鍋子，語音提醒翻面與火候",
+    "chips_zh": [
+      "第一道菜免費",
+      "繁中語音"
+    ],
+    "tagline_en": "AI watches your pan and calls the cooking steps by voice",
+    "chips_en": [
+      "First dish free",
+      "Chinese voice"
+    ],
+    "official": "https://panai.app/"
+  },
+  {
+    "slug": "novastorm-ai",
+    "name": "NovaStorm AI",
+    "category_zh": "行銷",
+    "category_en": "Marketing",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "生成廣告素材並送進 Meta 廣告草稿",
+    "chips_zh": [
+      "330 免費 credits",
+      "英文介面"
+    ],
+    "tagline_en": "Automated ad creative for e-commerce sellers",
+    "chips_en": [
+      "330 free credits",
+      "English UI"
+    ],
+    "official": "https://novastorm.ai/"
+  },
+  {
+    "slug": "jolt",
+    "name": "Jolt",
+    "category_zh": "開發",
+    "category_en": "Dev",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "Mac 終端機同時盯多個 coding agent",
+    "chips_zh": [
+      "7 天試用",
+      "Mac 版"
+    ],
+    "tagline_en": "Watch multiple coding agents from your Mac terminal",
+    "chips_en": [
+      "7-day trial",
+      "Mac"
+    ],
+    "official": "https://ixian.au/jolt"
+  },
+  {
+    "slug": "hicreator",
+    "name": "hiCreator",
+    "category_zh": "行銷",
+    "category_en": "Marketing",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "找海外創作者、查商務 email、寄邀約",
+    "chips_zh": [
+      "100 免費 credits",
+      "英文介面"
+    ],
+    "tagline_en": "Find and book creators for product marketing",
+    "chips_en": [
+      "100 free credits",
+      "English UI"
+    ],
+    "official": "https://hicreator.ai/"
+  },
+  {
+    "slug": "motn",
+    "name": "Motn",
+    "category_zh": "影片",
+    "category_en": "Video",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "一句 prompt 生成可編輯的影片廣告",
+    "chips_zh": [
+      "免費團隊",
+      "英文介面"
+    ],
+    "tagline_en": "Prompt-to-video ads you can edit frame by frame",
+    "chips_en": [
+      "Free team plan",
+      "English UI"
+    ],
+    "official": "https://www.motn.ai/"
+  },
+  {
+    "slug": "ultramock",
+    "name": "Ultramock",
+    "category_zh": "設計",
+    "category_en": "Design",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "App 畫面套 3D 裝置模型做宣傳圖與影片",
+    "chips_zh": [
+      "每週免費匯出",
+      "英文介面"
+    ],
+    "tagline_en": "App screenshots on 3D device mockups",
+    "chips_en": [
+      "Free weekly exports",
+      "English UI"
+    ],
+    "official": "https://www.ultramock.io/"
+  },
+  {
+    "slug": "pagent",
+    "name": "pagent",
+    "category_zh": "行銷",
+    "category_en": "Marketing",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "AI 自動跑網站 A/B 測試並上線勝出版本",
+    "chips_zh": [
+      "7 天試用",
+      "英文介面"
+    ],
+    "tagline_en": "AI runs A/B tests on your homepage automatically",
+    "chips_en": [
+      "7-day trial",
+      "English UI"
+    ],
+    "official": "https://www.pagent.ai/"
+  },
+  {
+    "slug": "athletedata-mcp",
+    "name": "athletedata MCP",
+    "category_zh": "日常",
+    "category_en": "Daily life",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "運動健康資料接進 Claude／ChatGPT 查詢",
+    "chips_zh": [
+      "7 天試用",
+      "英文介面"
+    ],
+    "tagline_en": "Your health and training data, queryable in Claude / ChatGPT",
+    "chips_en": [
+      "7-day trial",
+      "English UI"
+    ],
+    "official": "https://www.athletedata.health/mcp"
+  },
+  {
+    "slug": "musicproductionai",
+    "name": "MusicProductionAI",
+    "category_zh": "音樂",
+    "category_en": "Music",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "文字或哼唱生成伴奏，瀏覽器內混音分軌",
+    "chips_zh": [
+      "免費 6 首",
+      "英文介面"
+    ],
+    "tagline_en": "Generate background music from a text description",
+    "chips_en": [
+      "6 free tracks",
+      "English UI"
+    ],
+    "official": "https://musicproductionai.org/"
+  },
+  {
+    "slug": "reel-pipeline-studio",
+    "name": "Reel Pipeline Studio",
+    "category_zh": "影片",
+    "category_en": "Video",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "主題或文章在本機做成 Shorts／Reels",
+    "chips_zh": [
+      "瀏覽器試用",
+      "英文介面"
+    ],
+    "tagline_en": "One topic in, a vertical short video out",
+    "chips_en": [
+      "Browser trial",
+      "English UI"
+    ],
+    "official": "https://reelpipelinestudio.com/"
+  },
+  {
+    "slug": "ink",
+    "name": "Ink",
+    "category_zh": "寫作",
+    "category_en": "Writing",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "AI 草稿改寫成自然文字並保留事實數字",
+    "chips_zh": [
+      "免註冊試用",
+      "英文介面"
+    ],
+    "tagline_en": "Polish English writing so it sounds natural",
+    "chips_en": [
+      "No-signup trial",
+      "English UI"
+    ],
+    "official": "https://ink.ego.ist/"
+  },
+  {
+    "slug": "mootoon-studio",
+    "name": "MOOTOON STUDIO",
+    "category_zh": "設計",
+    "category_en": "Design",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "對話生成角色分鏡，把故事做成漫畫",
+    "chips_zh": [
+      "註冊送 credits",
+      "日文介面"
+    ],
+    "tagline_en": "Turn a story idea into a full comic with AI",
+    "chips_en": [
+      "Signup credits",
+      "Japanese UI"
+    ],
+    "official": "https://brand-studio.mootoon.ai/"
+  },
+  {
+    "slug": "snibl",
+    "name": "Snibl",
+    "category_zh": "日常",
+    "category_en": "Daily life",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "反白存片段進本機庫，向 AI 提問存過的內容",
+    "chips_zh": [
+      "Free 永久",
+      "英文介面"
+    ],
+    "tagline_en": "Highlight text anywhere, save it to a local searchable library",
+    "chips_en": [
+      "Free forever",
+      "English UI"
+    ],
+    "official": "https://snibl.app/"
+  },
+  {
+    "slug": "statementsight",
+    "name": "StatementSight",
+    "category_zh": "日常",
+    "category_en": "Daily life",
+    "flags": [
+      "free"
+    ],
+    "tagline_zh": "銀行對帳單 PDF 分類存款並匯出 Excel",
+    "chips_zh": [
+      "免費 5 頁",
+      "英文介面"
+    ],
+    "tagline_en": "Bank statement analysis for loan applications",
+    "chips_en": [
+      "5 free pages",
+      "English UI"
+    ],
+    "official": "https://www.statementsight.com/"
+  }
+]
